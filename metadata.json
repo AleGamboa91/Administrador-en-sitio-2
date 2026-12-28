@@ -1,0 +1,6 @@
+{
+  "name": "PROMETEO — Auditoría de Talento",
+  "description": "Evaluación comparativa y auditoría técnica de candidatos bajo Protocolo de Evidencia Líquida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
