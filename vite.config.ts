@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Administrador-en-sitio-2/',
     plugins: [
       react(),
       tailwindcss(),
